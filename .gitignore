@@ -1,0 +1,4 @@
+# Rekap hasil siswa (berisi email) — jangan di-commit
+Rekap-*.xlsx
+~$*
+desktop.ini
