@@ -6,7 +6,7 @@
    Sumber: _kerja/siswa/web/ di repo utama; disalin ke repo siswa oleh _kerja/buat_siswa.py. */
 
 const SISWA_KEY = 'tocflsiswa_siswa';
-const KIRIM_URL = "";   // ← diisi lewat _kerja/siswa/config.json (kirim_url) saat buat_siswa.py dijalankan
+const KIRIM_URL = "https://script.google.com/macros/s/AKfycbyfjuikO8FCzcVRh4QuFTE4YVKiEdfTBU8wvwB03UcKnyo9PLgz_YikcwtYEs3wxmk/exec";   // ← diisi lewat _kerja/siswa/config.json (kirim_url) saat buat_siswa.py dijalankan
 const LULUS = 80;       // nilai minimal Tes Bab untuk membuka bab berikutnya (dan untuk lulus tahap tes penempatan)
 const LEVELS = ['A0', 'A1', 'A2'];
 const VOL_LEVEL = { 1: 'A0', 2: 'A1', 3: 'A2' };
